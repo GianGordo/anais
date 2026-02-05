@@ -1,0 +1,335 @@
+/* Main App Container */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #FFF0F5 0%, #FFFFFF 30%, #FFE4EC 70%, #FFB6C1 100%);
+}
+
+/* Floating Hearts Container */
+.floating-hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.floating-heart {
+  position: absolute;
+  filter: blur(0.5px);
+}
+
+/* Landing Page */
+.landing-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.landing-content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.heart-icon {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 20px rgba(255, 20, 147, 0.4));
+}
+
+.landing-title {
+  font-family: var(--font-romantic);
+  font-size: 4rem;
+  color: var(--rose-red);
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+}
+
+.landing-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  opacity: 0.8;
+  font-weight: 300;
+}
+
+.click-hint {
+  margin-top: 3rem;
+  font-size: 1rem;
+  color: var(--pink-hot);
+  font-weight: 300;
+}
+
+/* Question Card */
+.question-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 30px;
+  padding: 3rem 4rem;
+  text-align: center;
+  box-shadow: 
+    0 20px 60px rgba(255, 105, 180, 0.2),
+    0 0 0 1px rgba(255, 105, 180, 0.1);
+  z-index: 1;
+  max-width: 90%;
+  position: relative;
+}
+
+.question-hearts {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.question-title {
+  font-family: var(--font-romantic);
+  font-size: 3rem;
+  color: var(--rose-red);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.question-from {
+  font-family: var(--font-romantic);
+  font-size: 1.5rem;
+  color: var(--pink-hot);
+  margin-bottom: 2rem;
+}
+
+/* Buttons Container */
+.buttons-container {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 80px;
+  position: relative;
+}
+
+/* Yes Button */
+.yes-button {
+  background: linear-gradient(135deg, var(--pink-hot), var(--rose-red));
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+  transition: all 0.3s ease;
+}
+
+.yes-button:hover {
+  box-shadow: 0 6px 25px rgba(255, 20, 147, 0.5);
+}
+
+/* Alternative Yes Button */
+.yes-button-alt {
+  background: linear-gradient(135deg, var(--rose-red), var(--pink-hot));
+}
+
+
+/* Celebration Container */
+.celebration-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  z-index: 1;
+  position: relative;
+}
+
+.celebration-content {
+  text-align: center;
+  z-index: 10;
+  position: relative;
+}
+
+.celebration-emoji {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.celebration-title {
+  font-family: var(--font-romantic);
+  font-size: 5rem;
+  color: var(--rose-red);
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 10px rgba(255, 105, 180, 0.4);
+}
+
+.celebration-subtitle {
+  font-family: var(--font-romantic);
+  font-size: 2.5rem;
+  color: var(--pink-hot);
+  margin-bottom: 2rem;
+}
+
+/* Sweet Message */
+.sweet-message {
+  margin-top: 1rem;
+}
+
+.message-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 2.5rem 3rem;
+  box-shadow: 
+    0 15px 40px rgba(255, 105, 180, 0.25),
+    0 0 0 1px rgba(255, 105, 180, 0.1);
+  max-width: 500px;
+}
+
+.message-text {
+  font-family: var(--font-body);
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.message-text-secondary {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  color: var(--pink-hot);
+  margin-bottom: 1.5rem;
+}
+
+.signature {
+  font-family: var(--font-romantic);
+  font-size: 1.3rem;
+  color: var(--rose-red);
+  margin-top: 1.5rem;
+}
+
+.signature-name {
+  font-size: 2rem;
+  display: block;
+  margin-top: 0.3rem;
+}
+
+/* Celebration Hearts */
+.celebration-heart {
+  z-index: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .landing-title {
+    font-size: 3rem;
+  }
+  
+  .landing-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .heart-icon {
+    font-size: 4rem;
+  }
+  
+  .question-card {
+    padding: 2rem 2.5rem;
+    border-radius: 25px;
+  }
+  
+  .question-title {
+    font-size: 2.2rem;
+  }
+  
+  .question-from {
+    font-size: 1.2rem;
+  }
+  
+  .yes-button {
+    font-size: 1.1rem;
+    padding: 0.9rem 2rem;
+  }
+  
+  .no-button {
+    font-size: 0.9rem;
+    padding: 0.7rem 1.5rem;
+  }
+  
+  .celebration-title {
+    font-size: 3.5rem;
+  }
+  
+  .celebration-subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .message-card {
+    padding: 2rem;
+  }
+  
+  .message-text {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-title {
+    font-size: 2.5rem;
+  }
+  
+  .question-card {
+    padding: 1.5rem 1.8rem;
+  }
+  
+  .question-title {
+    font-size: 1.8rem;
+  }
+  
+  .buttons-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .celebration-title {
+    font-size: 2.8rem;
+  }
+  
+  .celebration-subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+/* Animation for continuous sparkle effect */
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Pulse animation for hearts */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
